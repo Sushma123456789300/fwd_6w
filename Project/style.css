@@ -1,0 +1,128 @@
+/* General */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a2d9ff, #f5f8ff);
+  margin: 0;
+  padding: 0;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #4e73df, #6f9bff);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Main layout */
+main {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+/* Card styles */
+.task-form, .task-list {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+.task-form:hover, .task-list:hover {
+  transform: translateY(-3px);
+}
+
+/* Form inputs */
+form input, form textarea, form button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+form button {
+  background: linear-gradient(135deg, #4e73df, #6f9bff);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+form button:hover {
+  background: linear-gradient(135deg, #3b5acb, #5d88f2);
+  transform: scale(1.02);
+}
+
+/* Task items */
+.task {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 6px solid #4e73df;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  animation: fadeIn 0.5s ease;
+  position: relative;
+}
+.task h3 {
+  margin: 0 0 5px 0;
+}
+.task .subject-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #fff;
+}
+.task .due {
+  font-size: 0.85em;
+  color: #555;
+  margin-top: 5px;
+}
+
+.task button {
+  background: #ff5c5c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  transition: background 0.3s ease;
+}
+.task button:hover {
+  background: #e04848;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: linear-gradient(135deg, #4e73df, #6f9bff);
+  color: #fff;
+  margin-top: 20px;
+}
